@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0d1629"/>
+      <stop offset="100%" stop-color="#091224"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="78%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="18%" cy="22%" r="36%">
+      <stop offset="0%" stop-color="#167c80" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#167c80" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.35"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="340" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="340" rx="20" fill="url(#glowBlue)"/>
+  <rect width="1280" height="340" rx="20" fill="url(#glowTeal)"/>
+
+  <!-- Decorative halo motif (BlueOS nod) -->
+  <circle cx="1010" cy="170" r="118" fill="none" stroke="url(#ring)" stroke-width="2" stroke-opacity="0.35"/>
+  <circle cx="1010" cy="170" r="88" fill="none" stroke="url(#ring)" stroke-width="1.5" stroke-dasharray="6 8" stroke-opacity="0.45"/>
+  <ellipse cx="1010" cy="170" rx="145" ry="38" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-opacity="0.45" transform="rotate(-18 1010 170)"/>
+  <circle cx="1010" cy="170" r="34" fill="#0f172a" stroke="#67e8f9" stroke-width="2" stroke-opacity="0.8"/>
+  <text x="1010" y="177" text-anchor="middle" fill="#e0f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">a26x</text>
+
+  <!-- Pill badge -->
+  <rect x="74" y="64" width="236" height="30" rx="15" fill="#0f2942" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="94" cy="79" r="4" fill="#22d3ee"/>
+  <text x="108" y="84" fill="#bae6fd" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.2">ANDROID 17 • UNOFFICIAL</text>
+
+  <!-- Main title -->
+  <text x="72" y="156" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">
+    LineageOS 24.0 <tspan fill="url(#accentText)">× BlueOS 1.1</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="74" y="204" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="500">
+    Samsung Galaxy A26 5G · SM-A266B
+  </text>
+
+  <!-- Bottom metadata tags -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8">
+    <rect x="74" y="242" width="118" height="30" rx="8" fill="#111c33" stroke="#334155" stroke-width="1"/>
+    <text x="133" y="261" text-anchor="middle" fill="#cbd5e1">erd8835</text>
+
+    <rect x="204" y="242" width="104" height="30" rx="8" fill="#111c33" stroke="#334155" stroke-width="1"/>
+    <text x="256" y="261" text-anchor="middle" fill="#cbd5e1">arm64-v8a</text>
+
+    <rect x="320" y="242" width="112" height="30" rx="8" fill="#111c33" stroke="#334155" stroke-width="1"/>
+    <text x="376" y="261" text-anchor="middle" fill="#cbd5e1">header v4</text>
+
+    <rect x="444" y="242" width="136" height="30" rx="8" fill="#111c33" stroke="#334155" stroke-width="1"/>
+    <text x="512" y="261" text-anchor="middle" fill="#67e8f9">@leftcodek</text>
+  </g>
+
+  <rect x="1" y="1" width="1278" height="338" rx="19" fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1.5"/>
+</svg>
